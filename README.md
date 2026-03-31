@@ -10,7 +10,7 @@ This is a simple personal resume website built using HTML and CSS. It showcases 
   
   ● Responsive layout using basic HTML & CSS
   
-  ● Sections Include :
+  ● Sections Included :
   
         1. Career Objective
         2. Education
