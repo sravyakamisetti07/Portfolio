@@ -12,18 +12,18 @@ This is a simple personal resume website built using HTML and CSS. It showcases 
   
   ● Sections Included :
   
-        1. Career Objective
-        2. Education
-        3. Skills
-        4. Projects
-        5. Personal Details
-        6. Contact Information
-        7. Declaration
+   1. Career Objective
+   2. Education
+   3. Skills
+   4. Projects
+   5. Personal Details
+   6. Contact Information
+   7. Declaration
         
 🛠️ Technologies Used :
   
-        1. HTML5
-        2. CSS3
+  1. HTML5
+  2. CSS3
 
 📌 How To Run
   1. Download or clone the repository
