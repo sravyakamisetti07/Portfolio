@@ -19,7 +19,8 @@ This is a simple personal resume website built using HTML and CSS. It showcases 
         5. Personal Details
         6. Contact Information
         7. Declaration
-  ● Technologies Used :
+        
+🛠️ Technologies Used :
   
         1. HTML5
         2. CSS3
